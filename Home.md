@@ -39,9 +39,9 @@ De esta manera, la plataforma busca facilitar la administración de los espacios
 
 | Integrante | Rol |
 |------------|-----|
+| Kevin Cristofer Lorea Tannfeld | Scrum Master y Developer |
 | [Nombre del integrante] | [Rol] |
-| [Nombre del integrante] | [Rol] |
-| [Nombre del integrante] | [Rol] |
+
 
 ---
 
