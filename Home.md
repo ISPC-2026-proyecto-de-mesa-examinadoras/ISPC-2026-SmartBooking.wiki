@@ -1,13 +1,56 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>SmartBooking Solutions - Gestión de reservas para espacios de coworking</span></h1><p><strong><span>Módulo Programador de Aplicaciones para Móviles - Segundo Cuatrimestre - 2026</span></strong></p><h2><span>Descripción del Proyecto</span></h2><p><strong><span>SmartBooking Solutions</span></strong><span> es una aplicación móvil desarrollada para facilitar la gestión de reservas de un espacio de coworking, permitiendo a los usuarios organizar y administrar sus reservas de manera sencilla desde dispositivos Android.</span></p><p><span>Actualmente, la gestión de espacios de coworking requiere organizar los horarios de utilización de las salas, registrar las reservas de los usuarios y evitar conflictos entre diferentes solicitudes. Una administración poco organizada puede generar superposiciones de horarios, dificultades para consultar la disponibilidad y problemas al momento de modificar o cancelar una reserva.</span></p><p><span>Frente a esta problemática, </span><strong><span>SmartBooking Solutions</span></strong><span> propone una solución tecnológica que permite centralizar la gestión de reservas mediante una aplicación móvil conectada a un backend desarrollado con Django REST Framework.</span></p><p><span>La plataforma permite a los usuarios registrarse, iniciar sesión, consultar sus reservas, crear nuevas solicitudes, modificar sus datos y cancelar reservas existentes. Además, incorpora un rol de administrador que dispone de herramientas para gestionar los usuarios y las reservas del sistema.</span></p><p><span>La aplicación contempla reglas de negocio para evitar reservas superpuestas en una misma sala, impedir la selección de fechas u horarios pasados y garantizar que cada usuario solamente pueda gestionar sus propias reservas, mientras que los administradores cuentan con permisos de gestión general.</span></p><p><span>De esta manera, SmartBooking Solutions busca ofrecer una herramienta organizada, accesible y segura que facilite la administración de los espacios de coworking y mejore la experiencia de los usuarios.</span></p><h2><span>Tecnologías Utilizadas</span></h2><ul><li><p><strong><span>Lenguaje de programación:</span></strong><span> Java.</span></p></li><li><p><strong><span>Entorno de desarrollo:</span></strong><span> Android Studio.</span></p></li><li><p><strong><span>Diseño de interfaces:</span></strong><span> XML.</span></p></li><li><p><strong><span>Backend:</span></strong><span> Django REST Framework (DRF).</span></p></li><li><p><strong><span>Gestor de base de datos:</span></strong><span> MySQL.</span></p></li><li><p><strong><span>Comunicación con la API:</span></strong><span> Retrofit o Volley.</span></p></li><li><p><strong><span>Intercambio de información:</span></strong><span> JSON.</span></p></li><li><p><strong><span>Autenticación:</span></strong><span> JWT (JSON Web Token).</span></p></li><li><p><strong><span>Pruebas de API:</span></strong><span> Postman y Newman.</span></p></li><li><p><strong><span>Sistema de control de versiones:</span></strong><span> Git y GitHub.</span></p></li><li><p><strong><span>Gestión del proyecto:</span></strong><span> GitHub Projects, Issues, Milestones y Pull Requests.</span></p></li></ul><h2><span>Equipo de trabajo</span></h2>
-Integrante | Rol
--- | --
-[Nombre del integrante] | [Rol]
-[Nombre del integrante] | [Rol]
-[Nombre del integrante] | [Rol]
-[Nombre del integrante] | [Rol]
+# SmartBooking Solutions - Gestión de reservas para espacios de coworking
 
-<h2><span>Documentación del proyecto</span></h2><p><span>En este espacio se incorporarán los documentos correspondientes al desarrollo de SmartBooking Solutions.</span></p><ul><li><p><strong><span>Documentación ABP:</span></strong><span> [Pendiente de completar]</span></p></li><li><p><strong><span>Diagrama Entidad-Relación (DER):</span></strong><span> [Pendiente de completar]</span></p></li><li><p><strong><span>Modelo Relacional:</span></strong><span> [Pendiente de completar]</span></p></li><li><p><strong><span>Diagrama de clases:</span></strong><span> [Pendiente de completar]</span></p></li><li><p><strong><span>Plan de Ciberseguridad:</span></strong><span> [Pendiente de completar]</span></p></li><li><p><strong><span>Plan de Testing:</span></strong><span> [Pendiente de completar]</span></p></li><li><p><strong><span>Documentación de Accesibilidad:</span></strong><span> [Pendiente de completar]</span></p></li></ul><h2><span>Póster</span></h2><p><span>Enlace: [Pendiente de completar]</span></p><h2><span>Repositorio del proyecto</span></h2><p><span>GitHub: </span><a href="https://github.com/ISPC-2026-proyecto-de-mesa-examinadoras/ISPC-2026-SmartBooking"><span>https://github.com/ISPC-2026-proyecto-de-mesa-examinadoras/ISPC-2026-SmartBooking</span></a></p><!--EndFragment-->
-</body>
-</html>
+**Modulo programador de aplicaciones para moviles - Segundo Cuatrimestre - 2026**
+
+---
+
+## Descripción del Proyecto
+
+**SmartBooking Solutions** es una aplicación móvil desarrollada para facilitar la gestión de reservas de espacios de coworking, permitiendo a los usuarios organizar y administrar sus reservas desde dispositivos Android.
+
+Actualmente, la gestión de espacios de coworking requiere organizar los horarios de utilización de las salas, registrar las reservas de los usuarios y evitar conflictos entre diferentes solicitudes. Una administración poco organizada puede generar superposiciones de horarios, dificultades para consultar la disponibilidad y problemas al momento de modificar o cancelar una reserva.
+
+Frente a esta problemática, SmartBooking Solutions propone una solución tecnológica que permite centralizar la gestión de reservas mediante una aplicación móvil conectada a un backend desarrollado con Django REST Framework.
+
+La aplicación permite a los usuarios registrarse, iniciar sesión, consultar sus reservas, crear nuevas solicitudes, modificar sus datos personales y cancelar reservas existentes. Además, incorpora un rol de administrador que dispone de herramientas para gestionar los usuarios y las reservas del sistema.
+
+La propuesta de valor de SmartBooking Solutions se basa en ofrecer una gestión organizada y segura de las reservas, incorporando características como el control de horarios, la prevención de reservas superpuestas y la diferenciación de permisos según el tipo de usuario.
+
+De esta manera, la plataforma busca facilitar la administración de los espacios de coworking y ofrecer una experiencia sencilla, organizada y accesible para los usuarios.
+
+---
+
+## Tecnologías Utilizadas
+
+- **Lenguaje de programación:** Java.
+- **Entorno de desarrollo:** Android Studio.
+- **Diseño de interfaces:** XML.
+- **Backend:** Django REST Framework (DRF).
+- **Gestor de base de datos:** MySQL.
+- **Comunicación con la API:** Retrofit o Volley.
+- **Intercambio de información:** JSON.
+- **Autenticación:** JWT.
+- **Sistema de control de versiones:** Git y GitHub.
+- **Metodología de trabajo:** Scrum.
+
+---
+
+## Equipo de trabajo
+
+| Integrante | Rol |
+|------------|-----|
+| [Nombre del integrante] | [Rol] |
+| [Nombre del integrante] | [Rol] |
+| [Nombre del integrante] | [Rol] |
+
+---
+
+## Documentación ABP
+
+Link: [Pendiente de completar]
+
+---
+
+## Póster
+
+Link: [Pendiente de completar]
