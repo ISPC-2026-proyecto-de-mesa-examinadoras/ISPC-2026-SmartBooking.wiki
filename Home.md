@@ -1,4 +1,4 @@
-# SmartBooking Solutions - Gestión de reservas para espacios de coworking
+**SmartBooking Solutions - Gestión de reservas para espacios de coworking**
 
 **Modulo programador de aplicaciones para moviles - Segundo Cuatrimestre - 2026**
 
@@ -20,7 +20,7 @@ De esta manera, la plataforma busca facilitar la administración de los espacios
 
 ---
 
-## Tecnologías Utilizadas
+**Tecnologías Utilizadas**
 
 - **Lenguaje de programación:** Java.
 - **Entorno de desarrollo:** Android Studio.
@@ -35,7 +35,7 @@ De esta manera, la plataforma busca facilitar la administración de los espacios
 
 ---
 
-## Equipo de trabajo
+**Equipo de trabajo**
 
 | Integrante | Rol |
 |------------|-----|
@@ -45,12 +45,12 @@ De esta manera, la plataforma busca facilitar la administración de los espacios
 
 ---
 
-## Documentación ABP
+**Documentación ABP**
 
 Link: [Pendiente de completar]
 
 ---
 
-## Póster
+**Póster**
 
 Link: [Pendiente de completar]
