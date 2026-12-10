@@ -47,10 +47,10 @@ De esta manera, la plataforma busca facilitar la administración de los espacios
 
 **Documentación ABP**
 
-Link: [Pendiente de completar]
+Link: [ABP SmartBooking](https://drive.google.com/file/d/1fr1QKX8XQtS6WHkKwoPHGy8Nh_hpj-7r/view?usp=sharing)
 
 ---
 
 **Póster**
 
-Link: [Pendiente de completar]
+Link: [SmartBooking](https://canva.link/9lqnfm8ydrfbq9k)
