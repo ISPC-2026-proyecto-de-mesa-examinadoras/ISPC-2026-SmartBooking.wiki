@@ -22,4 +22,4 @@ Cambios del repositorio donde se implementan la autenticación JWT, los permisos
 
 Video donde se muestra el funcionamiento de las medidas de seguridad implementadas.
 
-🔗 [Video de seguridad]([COMPLETAR: link de Drive del video de seguridad])
+🔗 [Video de seguridad](https://drive.google.com/drive/folders/1xAkfmIGRs6Xl_3tqClRKAqu1O1P09O1I?usp=sharing)
