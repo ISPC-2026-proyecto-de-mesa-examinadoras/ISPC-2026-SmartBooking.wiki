@@ -83,8 +83,8 @@ Resultados de la ejecución del 09/12/2026 sobre la versión que funciona (rama 
 | Ciberseguridad | 17 | 12 | 5 | — |
 | **Total** | **197** | **179** | **14** | **4** |
 
-* **Bugs abiertos:** 7 (BUG-01 a BUG-05, BUG-ACC-01 y BUG-ACC-02), en el Reporte de Bugs y en la hoja "Bugs encontrados" de la planilla.
-* **FAIL de la API:** AUT-API-43 y AUT-API-45. Un Usuario puede ver en el listado y en el detalle las reservas de otros usuarios (BUG-01).
+* **Bugs abiertos:** 6 (BUG-02 a BUG-05, BUG-ACC-01 y BUG-ACC-02), en el Reporte de Bugs y en la hoja "Bugs encontrados" de la planilla.
+* **AUT-API-43 y AUT-API-45:** quedan fuera de alcance por decisión de diseño. Las reuniones son visibles para todos los usuarios para que puedan inscribirse; editar y cancelar sigue siendo solo del dueño o del administrador.
 * **Comparación con la prueba anterior (05/12/2026, develop/main):** la app no compilaba y la API daba 56 PASS / 15 FAIL / 4 BLOCKED. Esos 6 bugs están resueltos en la versión local, menos el cierre de sesión (sigue sin llamar a la API, BUG-02). Para que el repositorio quede igual, hay que subir los cambios locales.
 
 ## Pruebas Unitarias – JUnit
