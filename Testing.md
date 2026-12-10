@@ -21,6 +21,7 @@ Planilla que relaciona las Historias de Usuario, las reglas de negocio, los caso
 Carpeta que contiene las capturas y evidencias obtenidas durante la ejecución de los casos de prueba.
 
 🔗 [Evidencias de Pruebas](https://drive.google.com/drive/folders/1sMcLqQ8lKAUZYIwi-iby0IHY6PofcSj7)
+🔗 [Video de Pruebas](https://drive.google.com/drive/folders/1xAkfmIGRs6Xl_3tqClRKAqu1O1P09O1I?usp=sharing)
 
 ## Reporte de Bugs
 
